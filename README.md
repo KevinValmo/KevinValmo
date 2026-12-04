@@ -13,7 +13,7 @@ I've worked as a consultant and developer for almost eight years. I try to under
 
 <img src="assets/function-injection.svg" width="20" height="20" align="top" alt=""> **[Function Injection](https://kevinvalmo.github.io/function-injection/)**: every operation of a .NET application as a function, registered by a source generator and as fast as an interface call. [Repository](https://github.com/KevinValmo/function-injection) · [NuGet](https://www.nuget.org/packages/FunctionInjection)
 
-<img src="assets/dbmcp.svg" width="20" height="20" align="top" alt=""> **[dbmcp](https://kevinvalmo.github.io/dbmcp/)**: an MCP server for Windows and Linux that lets an AI agent query SQL Server, PostgreSQL, SQLite and Oracle, and change data only after you confirm. [Repository](https://github.com/KevinValmo/dbmcp) · [Download](https://github.com/KevinValmo/dbmcp/releases/latest)
+<img src="assets/dbmcp.svg" width="20" height="20" align="top" alt=""> **[dbmcp](https://kevinvalmo.github.io/dbmcp/)**: an MCP server for Windows, Linux and macOS that lets an AI agent query SQL Server, PostgreSQL, SQLite and Oracle, and change data only after you confirm. [Repository](https://github.com/KevinValmo/dbmcp) · [Download](https://github.com/KevinValmo/dbmcp/releases/latest)
 
 ### Apps
 
