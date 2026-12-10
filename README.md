@@ -1,7 +1,7 @@
 <a href="https://kevinvalmo.github.io/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.jpg">
-    <img src="assets/banner-light.jpg" alt="Kevin Valmorbida, Software Engineer in Italy: I build business applications on .NET and Angular. Behind, a snowy path near Rifugio Campogrosso.">
+    <img src="assets/banner-light.jpg" alt="Kevin Valmorbida, Software Engineer in Italy: I build business applications on .NET and Angular. Beside, Function Injection, a .NET library, dbmcp, an MCP server, and Euthymia, an Android app, over a snowy path near Rifugio Campogrosso.">
   </picture>
 </a>
 
